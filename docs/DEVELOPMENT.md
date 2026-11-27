@@ -167,7 +167,7 @@ Each space appears in the Studio navigation only when the server lets the accoun
 
 Browser tests: `tests/browser-reader/editorial.spec.mjs` (run by `npm run test:reader`) signs in as the fixture's TEST accounts: `test-author`, `test-reviewer` and `test-reviewer-b` (reviewers of `test-math`), `test-reviewer-physique` (reviewer of `test-physique` only), `test-author-reviewer`, `test-publisher`, `test-admin` and the invited student `test-student`.
 
-Development server: `cd web/studio && npm run dev` serves the Studio on http://127.0.0.1:5173/studio/ and proxies `/api`, `/static`, `/login` and `/logout` to a running application server (`LEARNOO_APP_URL`, default `http://127.0.0.1:8080`; `LEARNOO_STUDIO_PORT` changes 5173), keeping the browser's `Host` so the server's same-origin checks pass. Sign in through the proxied `/login`. The renderer experiment is not used.
+Development server: `cd web/studio && npm run dev` serves the Studio on http://127.0.0.1:5173/studio/ and proxies `/api`, `/assets`, `/static`, `/login`, `/logout`, `/learn` and `/invite` to a running application server (`LEARNOO_APP_URL`, default `http://127.0.0.1:8080`; `LEARNOO_STUDIO_PORT` changes 5173), keeping the browser's `Host` so the server's same-origin checks pass. Sign in through the proxied `/login`. The renderer experiment is not used.
 
 Try it (curl stores `Secure` cookies for `127.0.0.1`; browsers do the same for loopback):
 

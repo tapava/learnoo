@@ -30,7 +30,7 @@ function readerLessonStyles(): Plugin {
 // browser's Host so the server's same-origin checks pass.
 const app = process.env.LEARNOO_APP_URL ?? 'http://127.0.0.1:8080';
 const port = Number(process.env.LEARNOO_STUDIO_PORT ?? 5173);
-const proxy = Object.fromEntries(['/api', '/static', '/login', '/logout'].map((p) => [p, { target: app, changeOrigin: false }]));
+const proxy = Object.fromEntries(['/api', '/assets', '/static', '/login', '/logout', '/learn', '/invite'].map((p) => [p, { target: app, changeOrigin: false }]));
 
 export default defineConfig({
   // The application server serves the built bundle under /studio/ (docs/DEVELOPMENT.md).
